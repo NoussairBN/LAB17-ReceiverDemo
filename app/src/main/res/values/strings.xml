@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ReceiverDemo</string>
+    <string name="title_dashboard">SYSTEM DASHBOARD</string>
+    <string name="status_label">Receiver Status:</string>
+    <string name="status_inactive">Airplane Mode Receiver: INACTIVE</string>
+    <string name="status_active">Airplane Mode Receiver: ACTIVE</string>
+    <string name="btn_activate">ACTIVATE AIRPLANE MONITOR</string>
+    <string name="btn_deactivate">DEACTIVATE MONITORING</string>
+    <string name="btn_send_signal">SEND INTERNAL SIGNAL</string>
+    <string name="footer_lab">Lab 17 - System Broadcasts</string>
+    <string name="toast_signal_sent">Signal envoyé au Dashboard</string>
+</resources>
