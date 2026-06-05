@@ -1,4 +1,4 @@
-# 🛡️ ReceiverDemo - System Dashboard
+# ReceiverDemo - System Dashboard
 
 ## Présentation du Projet
 **ReceiverDemo** est une application Android éducative conçue pour démontrer la puissance et la flexibilité des `BroadcastReceiver`. L'application adopte une interface de type **"System Dashboard"** avec un design sombre (Dark Mode) et des accents **Bleu Électrique**, offrant une expérience utilisateur moderne et professionnelle.
@@ -43,12 +43,19 @@ Ce projet explore les mécanismes de communication inter-processus et système d
 
 ## Démonstration Vidéo
 
-> [Lien vers la vidéo ici]
+
+
+https://github.com/user-attachments/assets/ace9d7e9-bcf8-487c-ac61-5431c14f60f5
+
+
 
 ---
 
 ### Preuve de Test (ADB)
-![Test de Broadcast ADB](adb_test_result.png)
+
+<img width="1732" height="415" alt="adb_intent" src="https://github.com/user-attachments/assets/f0f6bf25-6b9f-460e-965d-b23a8851f286" />
+
+
 *Validation du BootReceiver via ADB : Le signal personnalisé `TEST_BOOT` est envoyé avec succès (`result=0`), déclenchant immédiatement la réaction de l'application sans nécessiter de redémarrage complet.*
 
 ---
